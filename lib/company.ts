@@ -1,3 +1,8 @@
+const MAP_COORDS = {
+  lat: 28.393590472733543, // <-- replace with your exact latitude
+  lng: 76.92164834232815,  // <-- replace with your exact longitude
+} as const;
+
 export const COMPANY = {
   name: "Veda Enterprises",
   tagline: "Connecting Quality with Reliability",
@@ -16,10 +21,10 @@ export const COMPANY = {
   emailHref: "mailto:vedaenterprises.com@gmail.com",
   gstin: "06EYHPS2778J1ZP",
   copyrightYear: 2026,
-  mapEmbedUrl:
-    "https://maps.google.com/maps?q=Killa+No.+18%2F02+(4-1),+Vill.+Kankrila,+Sector+87,+Near+Gurugram+University,+Gurugram,+Haryana&t=&z=14&ie=UTF8&iwloc=&output=embed",
-  mapDirectionUrl:
-    "https://www.google.com/maps/search/?api=1&query=Killa+No.+18%2F02+(4-1),+Vill.+Kankrila,+Sector+87,+Near+Gurugram+University,+Gurugram,+Haryana",
+  geo: MAP_COORDS,
+  mapEmbedUrl: `https://maps.google.com/maps?q=${MAP_COORDS.lat},${MAP_COORDS.lng}&z=16&ie=UTF8&iwloc=&output=embed`,
+  mapDirectionUrl: `https://maps.google.com/?q=${MAP_COORDS.lat},${MAP_COORDS.lng}`,
+
 } as const;
 
 export const WHATSAPP_TEMPLATES = {

@@ -33,20 +33,24 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${COMPANY.name} | Electronic Connectors & Components Supplier in Gurugram`,
+    default: `${COMPANY.name} | Electronic Components & Connectors Supplier in Gurgaon, New Gurgaon & IMT Manesar`,
     template: `%s | ${COMPANY.name}`,
   },
-  description: COMPANY.shortDescription,
+  description:
+    "Veda Enterprises is an electronic components and connectors supplier in Sector 87, New Gurgaon (Gurugram), serving Gurgaon and IMT Manesar with terminal blocks, Berg strips, FRC & D-Sub connectors, Relimate connectors, buzzers, and fuses.",
   keywords: [
     "Veda Enterprises",
-    "electronic connectors Gurugram",
-    "terminal blocks supplier",
-    "pluggable terminal blocks combicon",
-    "FRC connectors",
-    "berg strips pin headers",
-    "D-Sub connectors",
-    "relimate connectors",
-    "buzzers fuses cell holder",
+    "electronic components in Gurgaon",
+    "electronic components in New Gurgaon",
+    "electronic connectors supplier Gurugram",
+    "electronic components IMT Manesar",
+    "electronic parts supplier Sector 87 Gurgaon",
+    "pluggable terminal blocks combicon Gurgaon",
+    "FRC connectors flat cables Gurgaon",
+    "berg strips pin headers Gurgaon",
+    "D-Sub connectors Gurgaon",
+    "relimate 2510 connectors Gurgaon",
+    "buzzers fuses cell holder Gurgaon",
   ],
   alternates: {
     canonical: "/",
@@ -56,13 +60,15 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: SITE_URL,
     siteName: COMPANY.name,
-    title: `${COMPANY.name} — ${COMPANY.tagline}`,
-    description: COMPANY.shortDescription,
+    title: `${COMPANY.name} — Electronic Components Supplier in Gurgaon & New Gurgaon`,
+    description:
+      "Supplier of terminal blocks, Combicon connectors, Berg strips, FRC & D-Sub connectors, Relimate connectors, buzzers & fuses in Sector 87, New Gurgaon and IMT Manesar.",
   },
   twitter: {
     card: "summary_large_image",
-    title: `${COMPANY.name} — ${COMPANY.tagline}`,
-    description: COMPANY.shortDescription,
+    title: `${COMPANY.name} — Electronic Components Supplier in Gurgaon`,
+    description:
+      "Quality electronic connectors, terminal blocks, headers, buzzers & fuses in New Gurgaon, Gurugram & IMT Manesar.",
   },
 };
 

@@ -5,11 +5,14 @@ import { TOTAL_CATEGORIES, TOTAL_PRODUCTS } from "@/data/products";
 import { ProductsCatalog } from "@/components/products/ProductsCatalog";
 
 export const metadata: Metadata = {
-  title: "Our Products",
-  description: `Browse ${TOTAL_PRODUCTS} electronic connectors and components across ${TOTAL_CATEGORIES} categories from ${COMPANY.name}, Gurugram — pluggable terminal blocks, FRC connectors, berg strips, D-Sub connectors, relimate connectors, buzzers, and fuses.`,
+  title: "Electronic Components Catalog — Gurgaon, New Gurgaon & IMT Manesar",
+  description: `Browse ${TOTAL_PRODUCTS} electronic connectors and components across ${TOTAL_CATEGORIES} categories from ${COMPANY.name} in Sector 87, New Gurgaon (Gurugram) — serving Gurgaon and IMT Manesar.`,
+  alternates: {
+    canonical: "/products",
+  },
   openGraph: {
-    title: `Our Products | ${COMPANY.name}`,
-    description: `Explore ${TOTAL_PRODUCTS} connectors, terminal blocks, pin headers, cables, buzzers and fuses supplied by ${COMPANY.name}.`,
+    title: `Electronic Components Catalog | ${COMPANY.name} Gurgaon`,
+    description: `Explore ${TOTAL_PRODUCTS} connectors, terminal blocks, pin headers, cables, buzzers and fuses supplied in Gurgaon, New Gurgaon & IMT Manesar by ${COMPANY.name}.`,
   },
 };
 

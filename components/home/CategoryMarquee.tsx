@@ -13,7 +13,7 @@ export function CategoryMarquee() {
         {repeated.map((cat, idx) => (
           <Link
             key={`${cat.slug}-${idx}`}
-            href={`/products?category=${cat.slug}`}
+            href={`/products/${cat.slug}`}
             className="inline-flex shrink-0 items-center gap-3 rounded-full border border-border bg-cream px-4 py-1.5 text-xs font-semibold text-espresso transition-colors hover:border-caramel hover:bg-caramel-tint/70 sm:text-sm"
           >
             <span

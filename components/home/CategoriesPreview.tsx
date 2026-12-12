@@ -44,7 +44,7 @@ export function CategoriesPreview() {
           {CATEGORIES.map((category) => (
             <StaggerItem key={category.slug}>
               <Link
-                href={`/products?category=${category.slug}`}
+                href={`/products/${category.slug}`}
                 className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-surface p-4 shadow-warm transition-all duration-300 hover:-translate-y-1.5 hover:border-caramel/45 hover:shadow-warm-lg"
               >
                 <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl bg-cream">

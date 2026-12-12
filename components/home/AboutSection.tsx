@@ -72,8 +72,10 @@ export function AboutSection() {
             <h2 className="mt-4 font-heading text-3xl font-bold tracking-tight text-espresso sm:text-4xl">
               Your Component Supply Partner in Gurugram
             </h2>
-            <p className="mt-4 text-base leading-relaxed text-body">
-              {COMPANY.shortDescription}
+            <p className="mt-3 text-base leading-relaxed text-body">
+              Located in Sector 87, New Gurgaon (near Gurugram University), we supply
+              standard PCB connectors and custom wire assemblies to manufacturers,
+              workshops, and traders across Gurgaon, New Gurgaon, and IMT Manesar.
             </p>
             <p className="mt-3 text-base leading-relaxed text-body">
               Whether you are sourcing standard PCB connectors for regular
