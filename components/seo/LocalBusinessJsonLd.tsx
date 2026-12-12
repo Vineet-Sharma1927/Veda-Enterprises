@@ -9,6 +9,8 @@ export function LocalBusinessJsonLd() {
     description: COMPANY.shortDescription,
     slogan: COMPANY.tagline,
     url: SITE_URL,
+    logo: `${SITE_URL}/logo.png`,
+    image: `${SITE_URL}/logo.png`,
     telephone: `+91${COMPANY.phoneDisplay}`,
     email: COMPANY.email,
     taxID: COMPANY.gstin,

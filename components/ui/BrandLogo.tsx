@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { COMPANY } from "@/lib/company";
 
@@ -13,47 +14,24 @@ export function BrandLogo({
   return (
     <Link
       href="/"
-      className={`group inline-flex items-center gap-2.5 rounded-lg focus-visible:outline-2 focus-visible:outline-caramel ${className}`}
+      className={`group inline-flex flex-col items-start rounded-lg focus-visible:outline-2 focus-visible:outline-caramel ${className}`}
       aria-label={`${COMPANY.name} — Home`}
     >
-      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-caramel/25 bg-caramel-tint/70 text-caramel transition-transform duration-300 group-hover:scale-105">
-        {/* Minimal electronic connector-pin icon */}
-        <svg
-          viewBox="0 0 28 28"
-          fill="none"
-          aria-hidden="true"
-          className="h-6 w-6"
-        >
-          <rect
-            x="4"
-            y="6"
-            width="20"
-            height="11"
-            rx="2.5"
-            stroke="currentColor"
-            strokeWidth="2"
-          />
-          <circle cx="9.5" cy="11.5" r="1.5" fill="currentColor" />
-          <circle cx="14" cy="11.5" r="1.5" fill="currentColor" />
-          <circle cx="18.5" cy="11.5" r="1.5" fill="currentColor" />
-          <path
-            d="M9.5 17v5M14 17v5M18.5 17v5"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-          />
-        </svg>
+      <span className="relative -ml-3 block h-13 w-36 overflow-hidden sm:-ml-4 sm:h-16 sm:w-44">
+        <Image
+          src="/logo.png"
+          alt={COMPANY.name}
+          fill
+          priority
+          sizes="(max-width: 640px) 144px, 176px"
+          className="object-cover object-center transition-transform duration-300 group-hover:scale-[1.03]"
+        />
       </span>
-      <span className="flex flex-col leading-tight">
-        <span className="font-heading text-base font-bold tracking-tight text-espresso sm:text-lg">
-          {COMPANY.name}
+      {showTagline && (
+        <span className="mt-1 text-xs font-medium text-espresso/80">
+          {COMPANY.tagline}
         </span>
-        {showTagline && (
-          <span className="text-xs font-medium text-body">
-            {COMPANY.tagline}
-          </span>
-        )}
-      </span>
+      )}
     </Link>
   );
 }
